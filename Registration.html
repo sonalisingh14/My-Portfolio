@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+  <style>
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+form {
+    background: white;
+    max-width: 350px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: white;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .gender-options {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.gender-options input {
+    width: auto;
+}
+    .gender-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.gender-row input {
+    width: auto;
+    margin: 0 3px;
+}
+
+    select{
+      width:97%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: white;
+    }
+
+    button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(102,126,234,0.4);
+}
+  </style>
+</head>
+
+<body>
+
+    <h1>Student Registration</h1>
+
+  <form>
+
+    <label>Full Name:</label><br>
+    <input type="text" placeholder="Enter your name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" placeholder="Enter password"><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" placeholder="Enter phone number"><br><br>
+
+
+<div class="gender-row">
+    <strong>Gender:</strong>
+
+    <label>
+        <input type="radio" name="gender" value="Male"> Male
+    </label>
+
+    <label>
+        <input type="radio" name="gender" value="Female"> Female
+    </label>
+</div>
+
+<br>
+
+    <label>Date of Birth</label><br>
+<input type="text" id="dob" name="dob" placeholder="DD/MM/YYYY" maxlength="10">
+<br><br>
+
+    <label>Choose Course:</label><br><br>    
+
+    <select name="course">
+      <option value="">Select your course</option>
+      <option>B.Tech</option>
+      <option>BCA</option>
+      <option>MCA</option>
+      <option>BBA</option>
+      
+      </select>
+    <br><br>
+    <button type="submit">Register</button>
+
+  </form>
+  
+</body>
+</html>

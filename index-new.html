@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sonali Singh|Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+      body{
+
+        
+        
+        background-color: #f5f7fb;
+        font-family: Arial,sans-serif;
+        color: #263247;
+        margin: 0;
+        padding: 20px;
+        }
+
+      h1{
+        color: #263247;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        
+        }
+
+      h2{
+        color: #263247;
+        font-size: 25px;
+        margin-bottom: 20px;
+        }
+
+      p{
+        color: #555;
+        font-size: 17px;
+        }
+
+      .hero {
+    background: white;
+    padding: 45px 25px;
+    margin: 30px auto;
+    max-width: 750px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 30px;
+      }
+
+      
+
+       button {
+    background: #263247;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+       }
+
+      .about {
+    background-color: white;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 20px;
+    max-width: 750px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        text-align: left;
+        border: 1px solid #e5e7eb;
+box-shadow: 0 10px 30px rgba(91,75,219,0.10);
+transition: 0.3s ease;
+        border: 1px solid #ddd6fe;
+      }
+
+      .skills{
+    background-color: white;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 750px;
+    box-shadow: 0 5px 15px rgba(91,75,219,0.15);
+        border: 1 px solid #e5e7eb;
+}
+
+.skill-box {
+    background: #eeeaff;
+  color: #374151;
+    padding: 18px 22px;
+    margin: 12px;
+    border-radius: 10px;
+    display: inline-block;
+    font-weight: bold;
+    border: 1px solid #ddd6fe !important;
+    transition: 0.3s ease;
+  border: 1px solid #ddd6fe;
+  box-shadow: 0 5px 15px rgba (91,75,219,0.08);
+  transition: 0.3s ease;
+  border: 1px solid #ddd6fe;
+  
+}
+
+.skill-box:hover {
+    background: #263247;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(139,92,246,0.25);
+}
+
+      .projects{
+        background-color: white;
+        padding: 25px;
+        margin: 25px auto;
+        border-radius: 15px;
+        max-width: 760px;
+        box-shadow: 0 4px 12px lightgray;
+        }
+
+      .project-card{
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        transition: 0.3s;
+        background-color: #f5f7fb;
+        padding: 25px;
+        margin: 20px 0;
+        border-radius:12px;
+        border-left: 5px solid #263247;
+        box-shadow: 0 6px 18px rgba(139,92,246,0.15)
+        transition: 0.3s;
+        width:100%;
+        box-sizing: border-box;
+        
+      
+        }
+
+      .contact {
+    background-color: white;
+    padding: 35px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 810px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    box-sizing: border-box;   
+}
+
+input, textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 100px;
+}
+
+     footer{
+       background-color: #263247;
+       color: white;
+       padding: 25px;
+       margin-top: 40px;
+       border-radius: 12px;
+       text-align: center;
+       box-shadow: 0 5px 20px rgba(0,0,0,0.12)
+       }
+
+      footer p{
+        color: white;
+        }
+
+  button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5b4bdb;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+.project-card:hover {
+    transform: translateY(-8px);
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(38,50,71,0.20);
+}
+      project-card:active {
+        background:#f5f7fb;
+        }
+      @media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .hero, .about, .skills, .projects, .contact {
+        padding: 20px;
+        margin: 15px auto;
+        width: auto;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+      }
+
+      nav {
+    background-color: #263247;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin:0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+      .profile-img{
+        width: 140px;
+        height: 140px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: px solid #5b4bdb;
+        }
+
+      html{
+        scroll-behavior: smooth;
+        }
+
+      .social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    background-color: #5b4bdb;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 5px;
+}
+
+.social-links a:hover {
+    background-color: #3727a8;
+}
+
+      .profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 10%;
+    object-fit: center;
+    border: 2px solid #263247;
+    box-shadow: 0 8px 25px rgba(38,50,71,0.30);
+    margin-bottom: 15px;
+        
+      }
+
+      .hero h2 {
+    color: #5b4bdb;
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 5px;
+      }
+
+      section{
+        margin-bottom: 35px;
+        }
+
+      .about,.skills,.projects,.contact {
+        margin-top: 35px;
+        margin-bottom: 35px;
+        }
+
+      p{
+        line-height: 1.7;
+        font-size: 16px;
+        color: #536176;
+        }
+
+        nav{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 15px;
+          }
+
+        .profile-img {
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.profile-img:active {
+    transform: scale(1.15);
+}
+      button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(102,126,234,0.4);
+}
+      .tech-tags {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.tech-tags span {
+    background: #eef1ff;
+    color: #5b4bdb;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+      .hero-note {
+    color: #5b4bdb;
+    font-size: 15px;
+    font-style: italic;
+    margin-top: 8px;
+    font-weight: 500;
+      }
+
+      .about h2{
+        color:#5b4bdb;
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: left;
+        }
+
+      .about p{
+        color: #4b5563;
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: justify;
+        margin-top: 10px;
+        }
+
+      .about:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(91,75,219,0.16);
+      }
+
+      .about p{
+        font-size: 16px;
+        color: #374151;
+        line-height: 1.9;
+        text-align: left;
+        letter-spacing: 0.2px;
+        margin-bottom: 18px;
+        }
+
+        .skills h2 {
+    color: #5b4bdb;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+        }
+
+      .skills {
+    transition: 0.3s ease;
+        border: 1px solid #ddd6fe;
+}
+
+.skills:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
+}
+      .projects h2 {
+    color: #5b4bdb;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+      }
+
+      .contact h2 {
+    color: #5b4bdb;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+        
+      }
+
+     .projects {
+    transition: 0.3s ease;
+       border: 1px solid #ddd6fe;
+}
+
+.projects:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
+}
+      .contact {
+    transition: 0.3s ease;
+        border: 1px solid #ddd6fe;
+}
+
+.contact:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
+}
+        </style>
+  
+</head>
+
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+    <div class="hero">
+
+    <img src="picture.jpg" alt="My Profile" class="profile-img"
+      onclick="openPhoto()">
+
+    <div class="hero-content">
+        <p class="intro-tag">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm Sonali Singh 👋</h1>
+        <h2>Computer Science Student</h2>
+        <p>“Exploring the world of technology, learning new skills, and transforming ideas into reality through code.”</p>
+      <p class="hero-note">
+        Driven by curiosity, inspired by innovation, and passionate about creating something meaningful.
+      </p>
+        <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+    Explore My Work
+        </button>
+    </div>
+
+    </div>
+
+    <div class="about" id="about">
+  
+    <h2>About Me</h2>
+    <p>I’m a Computer Science and Engineering student with a keen interest in technology, programming, and web development.
+
+I enjoy learning new skills, exploring creative ideas, and turning them into practical projects. Currently, I’m strengthening my programming and development skills while building my journey in the tech world.
+
+My goal is to become a skilled developer who creates meaningful and impactful digital experiences.
+      
+    
+    </p>
+      </div>
+
+    <div class="skills" id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill-box">HTML</div>
+    <div class="skill-box">CSS</div>
+    <div class="skill-box">C++</div>
+    </div>
+
+    <div class="projects"id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>My Portfolio</h3>
+        <p>My personal portfolio website.</p>
+      <div class="tech-tags">
+    
+      </div>
+         
+      <a href="index.html" class="project-btn">
+        View Project
+      </a>
+    </div>
+
+    <div class="project-card">
+        <h3>Registration Form</h3>
+        <p>A simple registration form using HTML and CSS.</p>
+    
+      <a href="Registration.html" target="_blank"
+        class="project-btn">
+        View Project
+        </a>
+    </div>
+    </div>
+
+    <div class="contact"id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="button">Send Message</button>
+    </form>
+
+     <div class="social-links">
+    <a href="https://github.com/" target="_blank">GitHub</a>
+
+    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+     </div>
+      
+    </div>
+ 
+    <footer>
+    <p>© 2026 My Portfolio</p>
+    <p>Made with 💙 using HTML & CSS</p>
+    </footer>
+  
+</body>
+</html>
+
